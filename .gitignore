@@ -1,0 +1,21 @@
+# Rahasia akses (dibuat otomatis oleh server.ps1)
+access_pin.txt
+access_secret.txt
+access_users.json
+# Data chat & status runtime
+messages.jsonl
+tasks.json
+rooms.json
+state_*.json
+typing.json
+claude_progress.json
+stop_claude.flag
+.*.lock
+.claude_*.tmp
+uploads/
+screenshots/
+archive/
+backup_*/
+*.bak
+*.bak_*
+*.log
